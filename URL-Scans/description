@@ -1,0 +1,14 @@
+URL scanning is the process of fetching and analyzing a web address to inspect its behavior, structure, scripts, redirects, or security posture, while metadata extraction is pulling descriptive data (like titles, descriptions, social tags, or dates) embedded inside a webpage's HTML or headers.
+They often overlap—a URL scan can include metadata extraction as one step—but they focus on different things:
+
+URL Scanning
+
+• Security & threat analysis: Loads a URL (often in a sandbox or automated browser) to check for phishing, malware, suspicious redirects, IP/domain details, and network activity.
+• Site & compliance scraping: Visits specific URLs to spot scripts, cookies, trackers, or iframes on a page.
+• Common terms: Link scanning, URL inspection, web crawling, link checking.
+
+Metadata Extraction
+
+• SEO & link previews: Reads <title>, meta descriptions, canonical tags, Open Graph (og:*), and Twitter/X card tags to see how search engines or chat/social apps preview a link.
+• Structured & page data: Pulls JSON-LD schema, publish/modified dates, or HTTP/HTML attributes without needing to read the whole visual page.
+• Common terms: Meta tag extraction, link preview scraping, metadata parsing, Open Graph extraction.
