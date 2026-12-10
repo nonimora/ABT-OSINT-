@@ -1,2 +1,2 @@
-but the only QST is How u can handle all'f this infos ???
-𓆝 𓆟 𓆞 𓆝 𓆟 fukit I lv cats too !
+but the only QST is How u can handle all'f that infos ???
+𓆝 𓆟 𓆞 𓆝 𓆟 fukit' I lv' cats too !
